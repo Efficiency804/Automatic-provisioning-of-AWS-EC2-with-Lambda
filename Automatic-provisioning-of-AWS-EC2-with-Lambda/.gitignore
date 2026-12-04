@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and credentials
+.env
+.env.*
+.aws/
+*credentials*
+*.pem
+
+# Local/editor files
+.vscode/
+.idea/
+.DS_Store
